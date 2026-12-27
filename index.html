@@ -1,25 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>maile666 - Developer</title>
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 60px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
-    h1 { margin-bottom: 8px; }
-    .card { border: 1px solid #d0d7de; border-radius: 8px; padding: 16px 20px; margin-top: 24px; }
-    a { color: #0969da; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>maile666 · Developer</title>
+<meta name="description" content="maile666 的个人主页，开源软件项目展示。">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--text:#e6edf3;--muted:#8b949e;--accent:#7c5cff;--accent2:#2ea043}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(1000px 500px at 50% -10%,#2a1e5c 0,var(--bg) 60%);color:var(--text);line-height:1.7}
+.wrap{max-width:860px;margin:0 auto;padding:64px 20px 48px}
+.avatar{width:88px;height:88px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#b388ff);display:flex;align-items:center;justify-content:center;font-size:36px;font-weight:700;color:#fff}
+h1{font-size:40px;margin:20px 0 4px}.sub{color:var(--muted);margin:0 0 28px}
+.btn{display:inline-block;padding:10px 20px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;border:1px solid var(--border);color:var(--text);margin-left:10px}
+h2{margin:48px 0 16px;font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px}
+.card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0 0 14px}
+.tag{display:inline-block;font-size:12px;padding:2px 10px;border:1px solid var(--border);border-radius:999px;color:var(--muted);margin-right:6px}
+a{color:#a371f7}footer{margin-top:56px;color:var(--muted);font-size:14px;border-top:1px solid var(--border);padding-top:20px}
+</style>
 </head>
-<body>
-  <h1>Hi, I'm maile666</h1>
-  <p>I'm a developer who builds open-source software tools. This is my personal developer homepage, where I share the projects I work on. It is a non-commercial, software-development-related website.</p>
-  <div class="card">
-    <h2>Open-source project</h2>
-    <h3><a href="https://github.com/maile666/sub2clash">sub2clash</a></h3>
-    <p>sub2clash is a subscription conversion tool that converts proxy subscriptions into Clash configuration format, making it easy to manage and use subscription-based configurations.</p>
-    <p><a href="https://github.com/maile666/sub2clash">View sub2clash on GitHub</a></p>
-  </div>
-  <p>Find me on GitHub: <a href="https://github.com/maile666">github.com/maile666</a></p>
-</body>
-</html>
+<body><div class="wrap">
+<div class="avatar">m</div>
+<h1>maile666</h1>
+<p class="sub">开发者 · 开源工具作者。喜欢把繁琐的事做成简单好用的小工具。</p>
+<a class="btn" href="https://github.com/maile666">GitHub 主页</a>
+<a class="btn ghost" href="https://github.com/maile666/sub2clash">sub2clash</a>
+
+<h2>开源项目</h2>
+<div class="grid">
+<div class="card">
+<h3><a href="https://github.com/maile666/sub2clash">sub2clash</a></h3>
+<p>订阅转换工具：把 VLESS / VMess / Trojan / Shadowsocks 订阅转换成 Clash Meta 配置，零依赖 Python 实现。</p>
+<span class="tag">Python</span><span class="tag">Clash</span><span class="tag">MIT</span>
+</div>
+<div class="card">
+<h3>更多项目</h3>
+<p>新项目陆续发布中，欢迎在 GitHub 上关注。</p>
+<a href="https://github.com/maile666?tab=repositories">查看全部仓库 →</a>
+</div>
+</div>
+
+<h2>关于</h2>
+<p>这是我的个人开发者主页，用于展示开源软件项目，非商业用途。</p>
+<footer>© 2026 maile666 · maile666.is-a.dev</footer>
+</div></body></html>
